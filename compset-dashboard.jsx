@@ -11,7 +11,7 @@ const DEFAULT_HOTELS = [
     isYou: true,
     address: '1467 Carrsville Hwy, Franklin, VA',
     phone: '(757) 562-4770',
-    rooms: 42,
+    rooms: 48,
     rating: 3.0,
     reviews: 126,
   },
