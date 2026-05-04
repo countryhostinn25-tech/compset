@@ -18,7 +18,7 @@ A self-hosted competitive set tracking dashboard for Country Host Inn, Franklin 
 
 | Hotel | Rooms | Address |
 |---|---|---|
-| Country Host Inn (you) | 42 | 1467 Carrsville Hwy, Franklin |
+| Country Host Inn (you) | 48 | 1467 Carrsville Hwy, Franklin |
 | Quality Inn & Suites | 77 | 1620 Armory Dr, Franklin |
 | Super 8 by Wyndham | 50 | 1599 Armory Dr, Franklin |
 | EconoLodge | 50 | 1660 Armory Dr, Franklin |
