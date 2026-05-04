@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 250 249 246;
+  --foreground: 28 25 23;
+}
+
+html, body {
+  background: rgb(var(--background));
+  color: rgb(var(--foreground));
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.display-font { font-family: 'Fraunces', Georgia, serif; font-optical-sizing: auto; }
+.num-font { font-family: 'Fraunces', Georgia, serif; font-feature-settings: "tnum"; }
+
+* { -webkit-tap-highlight-color: transparent; }
